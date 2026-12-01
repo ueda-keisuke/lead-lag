@@ -1936,6 +1936,17 @@
       },
       "top_long": "Iron & Steel / Non-ferrous",
       "top_short": "Foods"
+    },
+    {
+      "date": "2026-11-30",
+      "shock_magnitude": 0.9177,
+      "factor_scores": {
+        "global": 0.071,
+        "country_spread": 0.4473,
+        "cyclical_defensive": 0.7982
+      },
+      "top_long": "Iron & Steel / Non-ferrous",
+      "top_short": "Retail"
     }
   ]
 }
