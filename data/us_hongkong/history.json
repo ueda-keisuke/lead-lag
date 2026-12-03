@@ -1837,6 +1837,17 @@
       },
       "top_long": "New Energy",
       "top_short": "Healthcare"
+    },
+    {
+      "date": "2026-12-02",
+      "shock_magnitude": 1.8282,
+      "factor_scores": {
+        "global": -1.4586,
+        "country_spread": -0.3733,
+        "cyclical_defensive": 1.037
+      },
+      "top_long": "Healthcare",
+      "top_short": "Clean Energy"
     }
   ]
 }

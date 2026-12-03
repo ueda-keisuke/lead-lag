@@ -1,9 +1,9 @@
 {
   "market_pair_id": "us_india",
-  "signal_date": "2026-12-01",
-  "generated_at": "2026-12-02T18:22:08.845908+00:00",
+  "signal_date": "2026-12-02",
+  "generated_at": "2026-12-03T22:12:11.836889+00:00",
   "leader_summary": {
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "sector_returns": [
       {
         "ticker": "XLB",
@@ -13,117 +13,117 @@
       {
         "ticker": "XLE",
         "name": "Energy",
-        "return_pct": 1.4
+        "return_pct": 0.87
       },
       {
         "ticker": "XLF",
         "name": "Financials",
-        "return_pct": -0.05
+        "return_pct": 0.65
       },
       {
         "ticker": "XLI",
         "name": "Industrials",
-        "return_pct": 1.84
+        "return_pct": 0.51
       },
       {
         "ticker": "XLK",
         "name": "Information Technology",
-        "return_pct": 2.28
+        "return_pct": -0.89
       },
       {
         "ticker": "XLP",
         "name": "Consumer Staples",
-        "return_pct": -0.76
+        "return_pct": 1.27
       },
       {
         "ticker": "XLRE",
         "name": "Real Estate",
-        "return_pct": -0.3
+        "return_pct": 0.53
       },
       {
         "ticker": "XLU",
         "name": "Utilities",
-        "return_pct": 0.76
+        "return_pct": 1.39
       },
       {
         "ticker": "XLV",
         "name": "Health Care",
-        "return_pct": -1.37
+        "return_pct": 1.69
       },
       {
         "ticker": "XLY",
         "name": "Consumer Discretionary",
-        "return_pct": 0.93
+        "return_pct": -0.04
       },
       {
         "ticker": "XLC",
         "name": "Communication Services",
-        "return_pct": 1.49
+        "return_pct": -0.29
       }
     ]
   },
   "signal": {
     "sectors": [
       {
-        "ticker": "ITBEES.NS",
-        "name": "IT",
-        "signal_score": 0.1265,
+        "ticker": "PHARMABEES.NS",
+        "name": "Pharma",
+        "signal_score": 0.3391,
         "position": "long",
         "rank": 1
       },
       {
-        "ticker": "PSUBNKBEES.NS",
-        "name": "PSU Banks",
-        "signal_score": 0.1197,
+        "ticker": "CONSUMBEES.NS",
+        "name": "Consumption",
+        "signal_score": 0.3301,
         "position": "long",
         "rank": 2
       },
       {
-        "ticker": "METALIETF.NS",
-        "name": "Metals",
-        "signal_score": 0.1172,
+        "ticker": "JUNIORBEES.NS",
+        "name": "Nifty Next 50",
+        "signal_score": -0.0695,
         "position": "neutral",
         "rank": 3
       },
       {
         "ticker": "INFRABEES.NS",
         "name": "Infrastructure",
-        "signal_score": 0.1089,
+        "signal_score": -0.076,
         "position": "neutral",
         "rank": 4
       },
       {
-        "ticker": "JUNIORBEES.NS",
-        "name": "Nifty Next 50",
-        "signal_score": 0.106,
+        "ticker": "AUTOIETF.NS",
+        "name": "Automobiles",
+        "signal_score": -0.0835,
         "position": "neutral",
         "rank": 5
       },
       {
-        "ticker": "AUTOIETF.NS",
-        "name": "Automobiles",
-        "signal_score": 0.0955,
+        "ticker": "METALIETF.NS",
+        "name": "Metals",
+        "signal_score": -0.0847,
         "position": "neutral",
         "rank": 6
       },
       {
         "ticker": "BANKBEES.NS",
         "name": "Banks",
-        "signal_score": 0.0881,
+        "signal_score": -0.0894,
         "position": "neutral",
         "rank": 7
       },
       {
-        "ticker": "PHARMABEES.NS",
-        "name": "Pharma",
-        "signal_score": -0.4143,
+        "ticker": "ITBEES.NS",
+        "name": "IT",
+        "signal_score": -0.1024,
         "position": "short",
         "rank": 8
       },
       {
-        "ticker": "CONSUMBEES.NS",
-        "name": "Consumption",
-        "signal_score": -0.44,
+        "ticker": "PSUBNKBEES.NS",
+        "name": "PSU Banks",
+        "signal_score": -0.1039,
         "position": "short",
         "rank": 9
       }
@@ -133,11 +133,11 @@
     "neutral_count": 5
   },
   "propagation_summary": {
-    "shock_magnitude": 1.5954,
+    "shock_magnitude": 1.794,
     "factor_scores": {
-      "global": -0.93,
-      "country_spread": 0.0084,
-      "cyclical_defensive": -1.2963
+      "global": -1.4903,
+      "country_spread": -0.148,
+      "cyclical_defensive": 0.9878
     }
   }
 }

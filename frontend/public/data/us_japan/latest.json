@@ -1,9 +1,9 @@
 {
   "market_pair_id": "us_japan",
-  "signal_date": "2026-12-01",
-  "generated_at": "2026-12-02T18:22:01.689942+00:00",
+  "signal_date": "2026-12-02",
+  "generated_at": "2026-12-03T22:12:07.358512+00:00",
   "leader_summary": {
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "sector_returns": [
       {
         "ticker": "XLB",
@@ -13,173 +13,173 @@
       {
         "ticker": "XLE",
         "name": "Energy",
-        "return_pct": 1.4
+        "return_pct": 0.87
       },
       {
         "ticker": "XLF",
         "name": "Financials",
-        "return_pct": -0.05
+        "return_pct": 0.65
       },
       {
         "ticker": "XLI",
         "name": "Industrials",
-        "return_pct": 1.84
+        "return_pct": 0.51
       },
       {
         "ticker": "XLK",
         "name": "Information Technology",
-        "return_pct": 2.28
+        "return_pct": -0.89
       },
       {
         "ticker": "XLP",
         "name": "Consumer Staples",
-        "return_pct": -0.76
+        "return_pct": 1.27
       },
       {
         "ticker": "XLRE",
         "name": "Real Estate",
-        "return_pct": -0.3
+        "return_pct": 0.53
       },
       {
         "ticker": "XLU",
         "name": "Utilities",
-        "return_pct": 0.76
+        "return_pct": 1.39
       },
       {
         "ticker": "XLV",
         "name": "Health Care",
-        "return_pct": -1.37
+        "return_pct": 1.69
       },
       {
         "ticker": "XLY",
         "name": "Consumer Discretionary",
-        "return_pct": 0.93
+        "return_pct": -0.04
       },
       {
         "ticker": "XLC",
         "name": "Communication Services",
-        "return_pct": 1.49
+        "return_pct": -0.29
       }
     ]
   },
   "signal": {
     "sectors": [
       {
-        "ticker": "1623.T",
-        "name": "Iron & Steel / Non-ferrous",
-        "signal_score": 0.1547,
+        "ticker": "1630.T",
+        "name": "Retail",
+        "signal_score": 0.1945,
         "position": "long",
         "rank": 1
       },
       {
-        "ticker": "1625.T",
-        "name": "Electronics & Precision",
-        "signal_score": 0.1511,
+        "ticker": "1621.T",
+        "name": "Pharmaceuticals",
+        "signal_score": 0.1937,
         "position": "long",
         "rank": 2
       },
       {
-        "ticker": "1624.T",
-        "name": "Machinery",
-        "signal_score": 0.1507,
+        "ticker": "1617.T",
+        "name": "Foods",
+        "signal_score": 0.1911,
         "position": "long",
         "rank": 3
       },
       {
-        "ticker": "1618.T",
-        "name": "Energy Resources",
-        "signal_score": 0.1321,
+        "ticker": "1628.T",
+        "name": "Transport & Logistics",
+        "signal_score": 0.1889,
         "position": "long",
         "rank": 4
       },
       {
-        "ticker": "1619.T",
-        "name": "Construction & Materials",
-        "signal_score": 0.1296,
+        "ticker": "1627.T",
+        "name": "Electric & Gas",
+        "signal_score": 0.1822,
         "position": "long",
         "rank": 5
       },
       {
-        "ticker": "1631.T",
-        "name": "Banks",
-        "signal_score": 0.1283,
+        "ticker": "1626.T",
+        "name": "IT & Services",
+        "signal_score": 0.1699,
         "position": "neutral",
         "rank": 6
       },
       {
-        "ticker": "1620.T",
-        "name": "Materials & Chemicals",
-        "signal_score": 0.1241,
+        "ticker": "1633.T",
+        "name": "Real Estate",
+        "signal_score": -0.0724,
         "position": "neutral",
         "rank": 7
       },
       {
         "ticker": "1629.T",
         "name": "Commerce & Wholesale",
-        "signal_score": 0.1098,
+        "signal_score": -0.0811,
         "position": "neutral",
         "rank": 8
       },
       {
         "ticker": "1632.T",
         "name": "Finance (ex Banks)",
-        "signal_score": 0.1026,
+        "signal_score": -0.0821,
         "position": "neutral",
         "rank": 9
       },
       {
-        "ticker": "1622.T",
-        "name": "Automobiles & Transport",
-        "signal_score": 0.0833,
+        "ticker": "1618.T",
+        "name": "Energy Resources",
+        "signal_score": -0.0856,
         "position": "neutral",
         "rank": 10
       },
       {
-        "ticker": "1633.T",
-        "name": "Real Estate",
-        "signal_score": 0.0698,
+        "ticker": "1622.T",
+        "name": "Automobiles & Transport",
+        "signal_score": -0.0877,
         "position": "neutral",
         "rank": 11
       },
       {
-        "ticker": "1627.T",
-        "name": "Electric & Gas",
-        "signal_score": -0.2007,
+        "ticker": "1631.T",
+        "name": "Banks",
+        "signal_score": -0.0946,
         "position": "neutral",
         "rank": 12
       },
       {
-        "ticker": "1626.T",
-        "name": "IT & Services",
-        "signal_score": -0.2217,
+        "ticker": "1619.T",
+        "name": "Construction & Materials",
+        "signal_score": -0.0965,
         "position": "short",
         "rank": 13
       },
       {
-        "ticker": "1628.T",
-        "name": "Transport & Logistics",
-        "signal_score": -0.2415,
+        "ticker": "1620.T",
+        "name": "Materials & Chemicals",
+        "signal_score": -0.0969,
         "position": "short",
         "rank": 14
       },
       {
-        "ticker": "1621.T",
-        "name": "Pharmaceuticals",
-        "signal_score": -0.2472,
+        "ticker": "1624.T",
+        "name": "Machinery",
+        "signal_score": -0.1066,
         "position": "short",
         "rank": 15
       },
       {
-        "ticker": "1617.T",
-        "name": "Foods",
-        "signal_score": -0.2575,
+        "ticker": "1623.T",
+        "name": "Iron & Steel / Non-ferrous",
+        "signal_score": -0.1066,
         "position": "short",
         "rank": 16
       },
       {
-        "ticker": "1630.T",
-        "name": "Retail",
-        "signal_score": -0.258,
+        "ticker": "1625.T",
+        "name": "Electronics & Precision",
+        "signal_score": -0.1092,
         "position": "short",
         "rank": 17
       }
@@ -189,11 +189,11 @@
     "neutral_count": 7
   },
   "propagation_summary": {
-    "shock_magnitude": 1.2777,
+    "shock_magnitude": 1.6474,
     "factor_scores": {
-      "global": -0.2247,
-      "country_spread": -0.8967,
-      "cyclical_defensive": -0.882
+      "global": -0.2974,
+      "country_spread": -1.4718,
+      "cyclical_defensive": 0.6778
     }
   }
 }
