@@ -1,122 +1,122 @@
 {
   "market_pair_id": "us_europe",
-  "signal_date": "2026-12-02",
-  "generated_at": "2026-12-03T22:12:10.819994+00:00",
+  "signal_date": "2026-12-03",
+  "generated_at": "2026-12-04T11:36:18.331263+00:00",
   "leader_summary": {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "sector_returns": [
       {
         "ticker": "XLB",
         "name": "Materials",
-        "return_pct": -0.27
+        "return_pct": 1.24
       },
       {
         "ticker": "XLE",
         "name": "Energy",
-        "return_pct": 0.87
+        "return_pct": -1.27
       },
       {
         "ticker": "XLF",
         "name": "Financials",
-        "return_pct": 0.65
+        "return_pct": -1.07
       },
       {
         "ticker": "XLI",
         "name": "Industrials",
-        "return_pct": 0.51
+        "return_pct": 0.83
       },
       {
         "ticker": "XLK",
         "name": "Information Technology",
-        "return_pct": -0.89
+        "return_pct": 1.84
       },
       {
         "ticker": "XLP",
         "name": "Consumer Staples",
-        "return_pct": 1.27
+        "return_pct": 0.03
       },
       {
         "ticker": "XLRE",
         "name": "Real Estate",
-        "return_pct": 0.53
+        "return_pct": 0.23
       },
       {
         "ticker": "XLU",
         "name": "Utilities",
-        "return_pct": 1.39
+        "return_pct": 0.34
       },
       {
         "ticker": "XLV",
         "name": "Health Care",
-        "return_pct": 1.69
+        "return_pct": -0.72
       },
       {
         "ticker": "XLY",
         "name": "Consumer Discretionary",
-        "return_pct": -0.04
+        "return_pct": -0.49
       },
       {
         "ticker": "XLC",
         "name": "Communication Services",
-        "return_pct": -0.29
+        "return_pct": -1.75
       }
     ]
   },
   "signal": {
     "sectors": [
       {
-        "ticker": "EXV4.DE",
-        "name": "Health Care",
-        "signal_score": 0.2277,
+        "ticker": "EXV3.DE",
+        "name": "Technology",
+        "signal_score": 0.2176,
         "position": "long",
         "rank": 1
       },
       {
-        "ticker": "EXV7.DE",
-        "name": "Telecommunications",
-        "signal_score": 0.1942,
+        "ticker": "EXV6.DE",
+        "name": "Energy",
+        "signal_score": 0.2105,
         "position": "long",
         "rank": 2
       },
       {
-        "ticker": "EXV9.DE",
-        "name": "Food & Beverage",
-        "signal_score": 0.1863,
+        "ticker": "EXV1.DE",
+        "name": "Banks",
+        "signal_score": 0.2,
         "position": "neutral",
         "rank": 3
       },
       {
-        "ticker": "EXV8.DE",
-        "name": "Utilities",
-        "signal_score": 0.1763,
+        "ticker": "EXV5.DE",
+        "name": "Industrial Goods",
+        "signal_score": 0.1779,
         "position": "neutral",
         "rank": 4
       },
       {
-        "ticker": "EXV5.DE",
-        "name": "Industrial Goods",
-        "signal_score": -0.1766,
+        "ticker": "EXV8.DE",
+        "name": "Utilities",
+        "signal_score": -0.168,
         "position": "neutral",
         "rank": 5
       },
       {
-        "ticker": "EXV1.DE",
-        "name": "Banks",
-        "signal_score": -0.2095,
+        "ticker": "EXV9.DE",
+        "name": "Food & Beverage",
+        "signal_score": -0.1742,
         "position": "neutral",
         "rank": 6
       },
       {
-        "ticker": "EXV3.DE",
-        "name": "Technology",
-        "signal_score": -0.2171,
+        "ticker": "EXV7.DE",
+        "name": "Telecommunications",
+        "signal_score": -0.1873,
         "position": "short",
         "rank": 7
       },
       {
-        "ticker": "EXV6.DE",
-        "name": "Energy",
-        "signal_score": -0.2175,
+        "ticker": "EXV4.DE",
+        "name": "Health Care",
+        "signal_score": -0.2075,
         "position": "short",
         "rank": 8
       }
@@ -126,11 +126,11 @@
     "neutral_count": 4
   },
   "propagation_summary": {
-    "shock_magnitude": 1.7633,
+    "shock_magnitude": 0.9791,
     "factor_scores": {
-      "global": -1.1745,
-      "country_spread": 1.1087,
-      "cyclical_defensive": -0.7076
+      "global": 0.3272,
+      "country_spread": -0.9199,
+      "cyclical_defensive": 0.0735
     }
   }
 }

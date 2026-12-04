@@ -1969,6 +1969,17 @@
       },
       "top_long": "Retail",
       "top_short": "Electronics & Precision"
+    },
+    {
+      "date": "2026-12-03",
+      "shock_magnitude": 0.7802,
+      "factor_scores": {
+        "global": 0.0728,
+        "country_spread": 0.4199,
+        "cyclical_defensive": -0.6535
+      },
+      "top_long": "Iron & Steel / Non-ferrous",
+      "top_short": "Retail"
     }
   ]
 }
