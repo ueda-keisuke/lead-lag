@@ -1892,6 +1892,17 @@
       },
       "top_long": "Technology",
       "top_short": "Health Care"
+    },
+    {
+      "date": "2026-12-04",
+      "shock_magnitude": 0.9945,
+      "factor_scores": {
+        "global": 0.0958,
+        "country_spread": 0.9389,
+        "cyclical_defensive": 0.3135
+      },
+      "top_long": "Health Care",
+      "top_short": "Technology"
     }
   ]
 }
