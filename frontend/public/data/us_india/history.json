@@ -1782,6 +1782,17 @@
       },
       "top_long": "Consumption",
       "top_short": "IT"
+    },
+    {
+      "date": "2026-12-07",
+      "shock_magnitude": 2.4742,
+      "factor_scores": {
+        "global": 1.9835,
+        "country_spread": 0.2509,
+        "cyclical_defensive": 1.4575
+      },
+      "top_long": "Consumption",
+      "top_short": "IT"
     }
   ]
 }

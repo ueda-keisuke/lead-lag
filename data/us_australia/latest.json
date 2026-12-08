@@ -1,64 +1,64 @@
 {
   "market_pair_id": "us_australia",
-  "signal_date": "2026-12-04",
-  "generated_at": "2026-12-05T04:35:31.400361+00:00",
+  "signal_date": "2026-12-07",
+  "generated_at": "2026-12-08T08:24:43.920296+00:00",
   "leader_summary": {
-    "date": "2026-12-04",
+    "date": "2026-12-07",
     "sector_returns": [
       {
         "ticker": "XLB",
         "name": "Materials",
-        "return_pct": 0.75
+        "return_pct": -1.65
       },
       {
         "ticker": "XLE",
         "name": "Energy",
-        "return_pct": 0.13
+        "return_pct": -0.67
       },
       {
         "ticker": "XLF",
         "name": "Financials",
-        "return_pct": -0.27
+        "return_pct": -0.35
       },
       {
         "ticker": "XLI",
         "name": "Industrials",
-        "return_pct": -0.96
+        "return_pct": -2.19
       },
       {
         "ticker": "XLK",
         "name": "Information Technology",
-        "return_pct": -3.76
+        "return_pct": -2.23
       },
       {
         "ticker": "XLP",
         "name": "Consumer Staples",
-        "return_pct": 1.0
+        "return_pct": -0.18
       },
       {
         "ticker": "XLRE",
         "name": "Real Estate",
-        "return_pct": 1.07
+        "return_pct": -0.38
       },
       {
         "ticker": "XLU",
         "name": "Utilities",
-        "return_pct": -0.54
+        "return_pct": -0.56
       },
       {
         "ticker": "XLV",
         "name": "Health Care",
-        "return_pct": 1.57
+        "return_pct": -0.02
       },
       {
         "ticker": "XLY",
         "name": "Consumer Discretionary",
-        "return_pct": -0.68
+        "return_pct": -2.18
       },
       {
         "ticker": "XLC",
         "name": "Communication Services",
-        "return_pct": -0.55
+        "return_pct": 1.74
       }
     ]
   },
@@ -67,70 +67,70 @@
       {
         "ticker": "HLTH.AX",
         "name": "Healthcare",
-        "signal_score": 0.3761,
+        "signal_score": 0.5448,
         "position": "long",
         "rank": 1
       },
       {
         "ticker": "QAU.AX",
         "name": "Gold",
-        "signal_score": 0.3626,
+        "signal_score": 0.5175,
         "position": "long",
         "rank": 2
       },
       {
         "ticker": "ATEC.AX",
         "name": "Technology",
-        "signal_score": -0.0513,
+        "signal_score": -0.0641,
         "position": "long",
         "rank": 3
       },
       {
         "ticker": "SLF.AX",
         "name": "Listed Property",
-        "signal_score": -0.0621,
+        "signal_score": -0.0834,
         "position": "neutral",
         "rank": 4
       },
       {
         "ticker": "MVA.AX",
         "name": "Australian Equities",
-        "signal_score": -0.0651,
+        "signal_score": -0.0903,
         "position": "neutral",
         "rank": 5
       },
       {
         "ticker": "OZR.AX",
         "name": "Resources",
-        "signal_score": -0.0684,
+        "signal_score": -0.0986,
         "position": "neutral",
         "rank": 6
       },
       {
         "ticker": "OZF.AX",
         "name": "Financials",
-        "signal_score": -0.0698,
+        "signal_score": -0.1078,
         "position": "neutral",
         "rank": 7
       },
       {
         "ticker": "QFN.AX",
         "name": "Financials (Beta)",
-        "signal_score": -0.0705,
+        "signal_score": -0.1103,
         "position": "short",
         "rank": 8
       },
       {
         "ticker": "FUEL.AX",
         "name": "Energy",
-        "signal_score": -0.0884,
+        "signal_score": -0.1423,
         "position": "short",
         "rank": 9
       },
       {
         "ticker": "OOO.AX",
         "name": "Crude Oil",
-        "signal_score": -0.0957,
+        "signal_score": -0.156,
         "position": "short",
         "rank": 10
       }
@@ -140,11 +140,11 @@
     "neutral_count": 4
   },
   "propagation_summary": {
-    "shock_magnitude": 1.0299,
+    "shock_magnitude": 2.4735,
     "factor_scores": {
-      "global": 0.1062,
-      "country_spread": 0.0272,
-      "cyclical_defensive": 1.024
+      "global": 1.5304,
+      "country_spread": 1.2262,
+      "cyclical_defensive": 1.5075
     }
   }
 }
