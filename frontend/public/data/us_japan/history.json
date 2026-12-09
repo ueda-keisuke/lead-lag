@@ -2002,6 +2002,17 @@
       },
       "top_long": "Foods",
       "top_short": "Iron & Steel / Non-ferrous"
+    },
+    {
+      "date": "2026-12-08",
+      "shock_magnitude": 0.4229,
+      "factor_scores": {
+        "global": 0.0968,
+        "country_spread": 0.382,
+        "cyclical_defensive": -0.1533
+      },
+      "top_long": "Electronics & Precision",
+      "top_short": "Retail"
     }
   ]
 }
