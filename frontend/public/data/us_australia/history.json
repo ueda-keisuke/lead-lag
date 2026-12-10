@@ -2013,6 +2013,17 @@
       },
       "top_long": "Listed Property",
       "top_short": "Gold"
+    },
+    {
+      "date": "2026-12-09",
+      "shock_magnitude": 1.0132,
+      "factor_scores": {
+        "global": -0.0674,
+        "country_spread": 0.0263,
+        "cyclical_defensive": -1.0106
+      },
+      "top_long": "Crude Oil",
+      "top_short": "Healthcare"
     }
   ]
 }
