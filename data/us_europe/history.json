@@ -1936,6 +1936,17 @@
       },
       "top_long": "Technology",
       "top_short": "Health Care"
+    },
+    {
+      "date": "2026-12-10",
+      "shock_magnitude": 6.5017,
+      "factor_scores": {
+        "global": 5.104,
+        "country_spread": -0.7701,
+        "cyclical_defensive": 3.9532
+      },
+      "top_long": "Telecommunications",
+      "top_short": "Technology"
     }
   ]
 }

@@ -1815,6 +1815,17 @@
       },
       "top_long": "PSU Banks",
       "top_short": "Consumption"
+    },
+    {
+      "date": "2026-12-10",
+      "shock_magnitude": 6.5111,
+      "factor_scores": {
+        "global": 6.5054,
+        "country_spread": 0.1644,
+        "cyclical_defensive": 0.2192
+      },
+      "top_long": "Consumption",
+      "top_short": "Infrastructure"
     }
   ]
 }
