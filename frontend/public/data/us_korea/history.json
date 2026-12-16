@@ -2035,6 +2035,17 @@
       },
       "top_long": "Consumer Staples",
       "top_short": "Semiconductor"
+    },
+    {
+      "date": "2026-12-15",
+      "shock_magnitude": 0.1125,
+      "factor_scores": {
+        "global": -0.0031,
+        "country_spread": -0.0042,
+        "cyclical_defensive": -0.1124
+      },
+      "top_long": "Semiconductor",
+      "top_short": "Consumer Staples"
     }
   ]
 }
