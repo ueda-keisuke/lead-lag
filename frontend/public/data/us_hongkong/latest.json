@@ -1,129 +1,129 @@
 {
   "market_pair_id": "us_hongkong",
-  "signal_date": "2026-12-15",
-  "generated_at": "2026-12-16T10:14:56.433506+00:00",
+  "signal_date": "2026-12-16",
+  "generated_at": "2026-12-17T03:23:44.705862+00:00",
   "leader_summary": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "sector_returns": [
       {
         "ticker": "XLB",
         "name": "Materials",
-        "return_pct": 0.0
+        "return_pct": -0.13
       },
       {
         "ticker": "XLE",
         "name": "Energy",
-        "return_pct": 0.0
+        "return_pct": 0.4
       },
       {
         "ticker": "XLF",
         "name": "Financials",
-        "return_pct": 0.0
+        "return_pct": 0.68
       },
       {
         "ticker": "XLI",
         "name": "Industrials",
-        "return_pct": 0.0
+        "return_pct": 0.58
       },
       {
         "ticker": "XLK",
         "name": "Information Technology",
-        "return_pct": 0.0
+        "return_pct": 2.99
       },
       {
         "ticker": "XLP",
         "name": "Consumer Staples",
-        "return_pct": 0.0
+        "return_pct": -0.2
       },
       {
         "ticker": "XLRE",
         "name": "Real Estate",
-        "return_pct": 0.0
+        "return_pct": 0.57
       },
       {
         "ticker": "XLU",
         "name": "Utilities",
-        "return_pct": 0.0
+        "return_pct": 0.17
       },
       {
         "ticker": "XLV",
         "name": "Health Care",
-        "return_pct": 0.0
+        "return_pct": 0.26
       },
       {
         "ticker": "XLY",
         "name": "Consumer Discretionary",
-        "return_pct": 0.0
+        "return_pct": -0.29
       },
       {
         "ticker": "XLC",
         "name": "Communication Services",
-        "return_pct": 0.0
+        "return_pct": 0.73
       }
     ]
   },
   "signal": {
     "sectors": [
       {
-        "ticker": "2801.HK",
-        "name": "Internet / Tech",
-        "signal_score": 0.0063,
+        "ticker": "3173.HK",
+        "name": "Consumer",
+        "signal_score": 0.0194,
         "position": "long",
         "rank": 1
       },
       {
-        "ticker": "3173.HK",
-        "name": "Consumer",
-        "signal_score": 0.0061,
+        "ticker": "3191.HK",
+        "name": "New Energy",
+        "signal_score": 0.0189,
         "position": "long",
         "rank": 2
       },
       {
-        "ticker": "3110.HK",
-        "name": "Clean Energy",
-        "signal_score": 0.0059,
+        "ticker": "3192.HK",
+        "name": "Semiconductor",
+        "signal_score": 0.0152,
         "position": "neutral",
         "rank": 3
       },
       {
-        "ticker": "3191.HK",
-        "name": "New Energy",
-        "signal_score": 0.0056,
+        "ticker": "2801.HK",
+        "name": "Internet / Tech",
+        "signal_score": 0.0086,
         "position": "neutral",
         "rank": 4
       },
       {
         "ticker": "3033.HK",
         "name": "CSOP Hang Seng Tech",
-        "signal_score": 0.0056,
+        "signal_score": 0.0058,
         "position": "neutral",
         "rank": 5
       },
       {
-        "ticker": "3067.HK",
-        "name": "Hang Seng Tech",
-        "signal_score": 0.0054,
+        "ticker": "2800.HK",
+        "name": "Hang Seng Index",
+        "signal_score": 0.0051,
         "position": "neutral",
         "rank": 6
       },
       {
-        "ticker": "3192.HK",
-        "name": "Semiconductor",
-        "signal_score": 0.0051,
+        "ticker": "3067.HK",
+        "name": "Hang Seng Tech",
+        "signal_score": 0.0049,
         "position": "neutral",
         "rank": 7
       },
       {
-        "ticker": "2800.HK",
-        "name": "Hang Seng Index",
-        "signal_score": 0.0046,
+        "ticker": "3110.HK",
+        "name": "Clean Energy",
+        "signal_score": 0.0043,
         "position": "short",
         "rank": 8
       },
       {
         "ticker": "3174.HK",
         "name": "Healthcare",
-        "signal_score": -0.0488,
+        "signal_score": -0.0737,
         "position": "short",
         "rank": 9
       }
@@ -133,11 +133,11 @@
     "neutral_count": 5
   },
   "propagation_summary": {
-    "shock_magnitude": 0.1303,
+    "shock_magnitude": 1.1026,
     "factor_scores": {
-      "global": -0.002,
-      "country_spread": -0.0046,
-      "cyclical_defensive": -0.1302
+      "global": -1.0548,
+      "country_spread": -0.2243,
+      "cyclical_defensive": -0.2297
     }
   }
 }

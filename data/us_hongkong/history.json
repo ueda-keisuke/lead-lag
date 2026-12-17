@@ -1947,6 +1947,17 @@
       },
       "top_long": "Internet / Tech",
       "top_short": "Healthcare"
+    },
+    {
+      "date": "2026-12-16",
+      "shock_magnitude": 1.1026,
+      "factor_scores": {
+        "global": -1.0548,
+        "country_spread": -0.2243,
+        "cyclical_defensive": -0.2297
+      },
+      "top_long": "Consumer",
+      "top_short": "Healthcare"
     }
   ]
 }
