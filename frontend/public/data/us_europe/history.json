@@ -1991,6 +1991,17 @@
       },
       "top_long": "Technology",
       "top_short": "Telecommunications"
+    },
+    {
+      "date": "2026-12-17",
+      "shock_magnitude": 3.7901,
+      "factor_scores": {
+        "global": -2.8284,
+        "country_spread": -0.2974,
+        "cyclical_defensive": -2.5053
+      },
+      "top_long": "Technology",
+      "top_short": "Telecommunications"
     }
   ]
 }
