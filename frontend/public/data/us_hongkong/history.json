@@ -1961,11 +1961,11 @@
     },
     {
       "date": "2026-12-17",
-      "shock_magnitude": 3.8518,
+      "shock_magnitude": 4.4439,
       "factor_scores": {
-        "global": -3.5637,
-        "country_spread": -0.4889,
-        "cyclical_defensive": -1.3775
+        "global": -4.3738,
+        "country_spread": -0.0903,
+        "cyclical_defensive": -0.7809
       },
       "top_long": "Consumer",
       "top_short": "Healthcare"

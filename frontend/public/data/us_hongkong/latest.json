@@ -1,7 +1,7 @@
 {
   "market_pair_id": "us_hongkong",
   "signal_date": "2026-12-17",
-  "generated_at": "2026-12-18T02:34:23.503134+00:00",
+  "generated_at": "2026-12-19T02:25:58.471408+00:00",
   "leader_summary": {
     "date": "2026-12-17",
     "sector_returns": [
@@ -38,7 +38,7 @@
       {
         "ticker": "XLRE",
         "name": "Real Estate",
-        "return_pct": 0.0
+        "return_pct": 1.03
       },
       {
         "ticker": "XLU",
@@ -58,7 +58,7 @@
       {
         "ticker": "XLC",
         "name": "Communication Services",
-        "return_pct": 0.0
+        "return_pct": 2.13
       }
     ]
   },
@@ -67,63 +67,63 @@
       {
         "ticker": "3173.HK",
         "name": "Consumer",
-        "signal_score": 0.0812,
+        "signal_score": 0.0658,
         "position": "long",
         "rank": 1
       },
       {
         "ticker": "3191.HK",
         "name": "New Energy",
-        "signal_score": 0.0775,
+        "signal_score": 0.0647,
         "position": "long",
         "rank": 2
       },
       {
         "ticker": "3192.HK",
         "name": "Semiconductor",
-        "signal_score": 0.0633,
+        "signal_score": 0.0507,
         "position": "neutral",
         "rank": 3
       },
       {
         "ticker": "2801.HK",
         "name": "Internet / Tech",
-        "signal_score": 0.0469,
+        "signal_score": 0.0229,
         "position": "neutral",
         "rank": 4
       },
       {
         "ticker": "3033.HK",
         "name": "CSOP Hang Seng Tech",
-        "signal_score": 0.0345,
+        "signal_score": 0.0117,
         "position": "neutral",
         "rank": 5
       },
       {
-        "ticker": "3110.HK",
-        "name": "Clean Energy",
-        "signal_score": 0.0318,
+        "ticker": "3067.HK",
+        "name": "Hang Seng Tech",
+        "signal_score": 0.0086,
         "position": "neutral",
         "rank": 6
       },
       {
-        "ticker": "3067.HK",
-        "name": "Hang Seng Tech",
-        "signal_score": 0.0302,
+        "ticker": "2800.HK",
+        "name": "Hang Seng Index",
+        "signal_score": 0.0084,
         "position": "neutral",
         "rank": 7
       },
       {
-        "ticker": "2800.HK",
-        "name": "Hang Seng Index",
-        "signal_score": 0.0273,
+        "ticker": "3110.HK",
+        "name": "Clean Energy",
+        "signal_score": 0.0051,
         "position": "short",
         "rank": 8
       },
       {
         "ticker": "3174.HK",
         "name": "Healthcare",
-        "signal_score": -0.4847,
+        "signal_score": -0.2466,
         "position": "short",
         "rank": 9
       }
@@ -133,11 +133,11 @@
     "neutral_count": 5
   },
   "propagation_summary": {
-    "shock_magnitude": 3.8518,
+    "shock_magnitude": 4.4439,
     "factor_scores": {
-      "global": -3.5637,
-      "country_spread": -0.4889,
-      "cyclical_defensive": -1.3775
+      "global": -4.3738,
+      "country_spread": -0.0903,
+      "cyclical_defensive": -0.7809
     }
   }
 }

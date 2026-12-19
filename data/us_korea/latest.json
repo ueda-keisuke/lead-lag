@@ -1,39 +1,39 @@
 {
   "market_pair_id": "us_korea",
-  "signal_date": "2026-12-17",
-  "generated_at": "2026-12-18T02:34:13.143153+00:00",
+  "signal_date": "2026-12-18",
+  "generated_at": "2026-12-19T02:25:51.291310+00:00",
   "leader_summary": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "sector_returns": [
       {
         "ticker": "XLB",
         "name": "Materials",
-        "return_pct": 1.11
+        "return_pct": 0.0
       },
       {
         "ticker": "XLE",
         "name": "Energy",
-        "return_pct": 2.62
+        "return_pct": 0.0
       },
       {
         "ticker": "XLF",
         "name": "Financials",
-        "return_pct": 2.03
+        "return_pct": 0.0
       },
       {
         "ticker": "XLI",
         "name": "Industrials",
-        "return_pct": 2.2
+        "return_pct": 0.0
       },
       {
         "ticker": "XLK",
         "name": "Information Technology",
-        "return_pct": 5.71
+        "return_pct": 0.0
       },
       {
         "ticker": "XLP",
         "name": "Consumer Staples",
-        "return_pct": 0.34
+        "return_pct": 0.0
       },
       {
         "ticker": "XLRE",
@@ -43,17 +43,17 @@
       {
         "ticker": "XLU",
         "name": "Utilities",
-        "return_pct": 1.81
+        "return_pct": 0.0
       },
       {
         "ticker": "XLV",
         "name": "Health Care",
-        "return_pct": 0.83
+        "return_pct": 0.0
       },
       {
         "ticker": "XLY",
         "name": "Consumer Discretionary",
-        "return_pct": 1.79
+        "return_pct": 0.0
       },
       {
         "ticker": "XLC",
@@ -67,70 +67,70 @@
       {
         "ticker": "091160.KS",
         "name": "Semiconductor",
-        "signal_score": 0.1901,
+        "signal_score": 0.0176,
         "position": "long",
         "rank": 1
       },
       {
         "ticker": "102970.KS",
         "name": "Securities",
-        "signal_score": 0.1574,
+        "signal_score": 0.0164,
         "position": "long",
         "rank": 2
       },
       {
         "ticker": "117460.KS",
         "name": "Energy & Chemicals",
-        "signal_score": 0.1454,
+        "signal_score": 0.0159,
         "position": "long",
         "rank": 3
       },
       {
         "ticker": "117680.KS",
         "name": "Steel",
-        "signal_score": 0.1433,
+        "signal_score": 0.0155,
         "position": "neutral",
         "rank": 4
       },
       {
         "ticker": "117700.KS",
         "name": "Construction",
-        "signal_score": 0.1344,
+        "signal_score": 0.0151,
         "position": "neutral",
         "rank": 5
       },
       {
-        "ticker": "091170.KS",
-        "name": "Banks",
-        "signal_score": 0.104,
+        "ticker": "091180.KS",
+        "name": "Automobiles",
+        "signal_score": 0.014,
         "position": "neutral",
         "rank": 6
       },
       {
-        "ticker": "091180.KS",
-        "name": "Automobiles",
-        "signal_score": 0.1022,
+        "ticker": "091170.KS",
+        "name": "Banks",
+        "signal_score": 0.0122,
         "position": "neutral",
         "rank": 7
       },
       {
         "ticker": "244580.KS",
         "name": "Bio & Healthcare",
-        "signal_score": -0.3338,
+        "signal_score": -0.037,
         "position": "short",
         "rank": 8
       },
       {
         "ticker": "140710.KS",
         "name": "Insurance",
-        "signal_score": -0.3542,
+        "signal_score": -0.0393,
         "position": "short",
         "rank": 9
       },
       {
         "ticker": "266410.KS",
         "name": "Consumer Staples",
-        "signal_score": -0.3896,
+        "signal_score": -0.0413,
         "position": "short",
         "rank": 10
       }
@@ -140,11 +140,11 @@
     "neutral_count": 4
   },
   "propagation_summary": {
-    "shock_magnitude": 3.7781,
+    "shock_magnitude": 0.1538,
     "factor_scores": {
-      "global": -3.5538,
-      "country_spread": -0.6026,
-      "cyclical_defensive": -1.1321
+      "global": 0.0792,
+      "country_spread": 0.0255,
+      "cyclical_defensive": -0.1293
     }
   }
 }

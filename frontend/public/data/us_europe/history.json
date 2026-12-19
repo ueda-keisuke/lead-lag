@@ -1994,11 +1994,11 @@
     },
     {
       "date": "2026-12-17",
-      "shock_magnitude": 3.7901,
+      "shock_magnitude": 4.4261,
       "factor_scores": {
-        "global": -2.8284,
-        "country_spread": -0.2974,
-        "cyclical_defensive": -2.5053
+        "global": -3.4375,
+        "country_spread": 0.5015,
+        "cyclical_defensive": -2.7426
       },
       "top_long": "Technology",
       "top_short": "Telecommunications"
