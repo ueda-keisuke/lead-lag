@@ -1969,6 +1969,17 @@
       },
       "top_long": "Consumer",
       "top_short": "Healthcare"
+    },
+    {
+      "date": "2026-12-21",
+      "shock_magnitude": 1.0387,
+      "factor_scores": {
+        "global": -0.9026,
+        "country_spread": -0.1561,
+        "cyclical_defensive": -0.4897
+      },
+      "top_long": "New Energy",
+      "top_short": "Healthcare"
     }
   ]
 }
