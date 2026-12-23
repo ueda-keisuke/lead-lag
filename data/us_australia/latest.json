@@ -1,7 +1,7 @@
 {
   "market_pair_id": "us_australia",
   "signal_date": "2026-12-21",
-  "generated_at": "2026-12-22T04:02:10.217004+00:00",
+  "generated_at": "2026-12-23T03:29:03.115136+00:00",
   "leader_summary": {
     "date": "2026-12-21",
     "sector_returns": [
@@ -67,14 +67,14 @@
       {
         "ticker": "OOO.AX",
         "name": "Crude Oil",
-        "signal_score": 0.0536,
+        "signal_score": 0.0537,
         "position": "long",
         "rank": 1
       },
       {
         "ticker": "FUEL.AX",
         "name": "Energy",
-        "signal_score": 0.0497,
+        "signal_score": 0.0498,
         "position": "long",
         "rank": 2
       },
@@ -142,8 +142,8 @@
   "propagation_summary": {
     "shock_magnitude": 1.0051,
     "factor_scores": {
-      "global": -0.7268,
-      "country_spread": -0.5484,
+      "global": -0.7257,
+      "country_spread": -0.55,
       "cyclical_defensive": -0.4256
     }
   }

@@ -1,7 +1,7 @@
 {
   "market_pair_id": "us_japan",
   "signal_date": "2026-12-21",
-  "generated_at": "2026-12-22T04:01:57.606446+00:00",
+  "generated_at": "2026-12-23T03:28:50.692635+00:00",
   "leader_summary": {
     "date": "2026-12-21",
     "sector_returns": [
@@ -88,49 +88,49 @@
       {
         "ticker": "1618.T",
         "name": "Energy Resources",
-        "signal_score": 0.0506,
+        "signal_score": 0.0507,
         "position": "long",
         "rank": 4
       },
       {
         "ticker": "1631.T",
         "name": "Banks",
-        "signal_score": 0.048,
+        "signal_score": 0.0479,
         "position": "long",
         "rank": 5
       },
       {
         "ticker": "1619.T",
         "name": "Construction & Materials",
-        "signal_score": 0.0461,
+        "signal_score": 0.046,
         "position": "neutral",
         "rank": 6
       },
       {
         "ticker": "1620.T",
         "name": "Materials & Chemicals",
-        "signal_score": 0.0443,
+        "signal_score": 0.0442,
         "position": "neutral",
         "rank": 7
       },
       {
         "ticker": "1629.T",
         "name": "Commerce & Wholesale",
-        "signal_score": 0.0383,
+        "signal_score": 0.0382,
         "position": "neutral",
         "rank": 8
       },
       {
         "ticker": "1632.T",
         "name": "Finance (ex Banks)",
-        "signal_score": 0.0376,
+        "signal_score": 0.0377,
         "position": "neutral",
         "rank": 9
       },
       {
         "ticker": "1622.T",
         "name": "Automobiles & Transport",
-        "signal_score": 0.0202,
+        "signal_score": 0.0203,
         "position": "neutral",
         "rank": 10
       },
@@ -144,7 +144,7 @@
       {
         "ticker": "1627.T",
         "name": "Electric & Gas",
-        "signal_score": -0.0624,
+        "signal_score": -0.0623,
         "position": "neutral",
         "rank": 12
       },
@@ -158,14 +158,14 @@
       {
         "ticker": "1621.T",
         "name": "Pharmaceuticals",
-        "signal_score": -0.0847,
+        "signal_score": -0.0846,
         "position": "short",
         "rank": 14
       },
       {
         "ticker": "1628.T",
         "name": "Transport & Logistics",
-        "signal_score": -0.0851,
+        "signal_score": -0.085,
         "position": "short",
         "rank": 15
       },
@@ -179,7 +179,7 @@
       {
         "ticker": "1617.T",
         "name": "Foods",
-        "signal_score": -0.0924,
+        "signal_score": -0.0925,
         "position": "short",
         "rank": 17
       }
@@ -189,11 +189,11 @@
     "neutral_count": 7
   },
   "propagation_summary": {
-    "shock_magnitude": 0.9661,
+    "shock_magnitude": 0.9659,
     "factor_scores": {
-      "global": -0.2473,
-      "country_spread": -0.883,
-      "cyclical_defensive": -0.3041
+      "global": -0.2669,
+      "country_spread": -0.8767,
+      "cyclical_defensive": -0.3053
     }
   }
 }

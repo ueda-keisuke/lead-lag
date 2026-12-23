@@ -2005,11 +2005,11 @@
     },
     {
       "date": "2026-12-21",
-      "shock_magnitude": 1.0072,
+      "shock_magnitude": 1.0071,
       "factor_scores": {
-        "global": -0.7206,
-        "country_spread": -0.0005,
-        "cyclical_defensive": -0.7036
+        "global": -0.7204,
+        "country_spread": 0.0728,
+        "cyclical_defensive": -0.6999
       },
       "top_long": "Technology",
       "top_short": "Telecommunications"

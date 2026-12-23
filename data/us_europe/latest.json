@@ -1,7 +1,7 @@
 {
   "market_pair_id": "us_europe",
   "signal_date": "2026-12-21",
-  "generated_at": "2026-12-22T04:02:02.614301+00:00",
+  "generated_at": "2026-12-23T03:28:55.683609+00:00",
   "leader_summary": {
     "date": "2026-12-21",
     "sector_returns": [
@@ -67,7 +67,7 @@
       {
         "ticker": "EXV3.DE",
         "name": "Technology",
-        "signal_score": 0.1051,
+        "signal_score": 0.105,
         "position": "long",
         "rank": 1
       },
@@ -81,7 +81,7 @@
       {
         "ticker": "EXV1.DE",
         "name": "Banks",
-        "signal_score": 0.0828,
+        "signal_score": 0.0827,
         "position": "neutral",
         "rank": 3
       },
@@ -109,7 +109,7 @@
       {
         "ticker": "EXV4.DE",
         "name": "Health Care",
-        "signal_score": -0.0936,
+        "signal_score": -0.0934,
         "position": "short",
         "rank": 7
       },
@@ -126,11 +126,11 @@
     "neutral_count": 4
   },
   "propagation_summary": {
-    "shock_magnitude": 1.0072,
+    "shock_magnitude": 1.0071,
     "factor_scores": {
-      "global": -0.7206,
-      "country_spread": -0.0005,
-      "cyclical_defensive": -0.7036
+      "global": -0.7204,
+      "country_spread": 0.0728,
+      "cyclical_defensive": -0.6999
     }
   }
 }

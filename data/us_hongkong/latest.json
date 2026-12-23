@@ -1,7 +1,7 @@
 {
   "market_pair_id": "us_hongkong",
   "signal_date": "2026-12-21",
-  "generated_at": "2026-12-22T04:02:07.671726+00:00",
+  "generated_at": "2026-12-23T03:29:00.536033+00:00",
   "leader_summary": {
     "date": "2026-12-21",
     "sector_returns": [
@@ -81,7 +81,7 @@
       {
         "ticker": "3192.HK",
         "name": "Semiconductor",
-        "signal_score": 0.0246,
+        "signal_score": 0.0245,
         "position": "neutral",
         "rank": 3
       },
@@ -109,7 +109,7 @@
       {
         "ticker": "3067.HK",
         "name": "Hang Seng Tech",
-        "signal_score": 0.0174,
+        "signal_score": 0.0175,
         "position": "neutral",
         "rank": 7
       },
@@ -133,11 +133,11 @@
     "neutral_count": 5
   },
   "propagation_summary": {
-    "shock_magnitude": 1.0387,
+    "shock_magnitude": 1.0388,
     "factor_scores": {
-      "global": -0.9026,
-      "country_spread": -0.1561,
-      "cyclical_defensive": -0.4897
+      "global": -0.8989,
+      "country_spread": -0.1765,
+      "cyclical_defensive": -0.4898
     }
   }
 }
