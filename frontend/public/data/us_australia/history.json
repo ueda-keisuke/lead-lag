@@ -2112,6 +2112,17 @@
       },
       "top_long": "Crude Oil",
       "top_short": "Healthcare"
+    },
+    {
+      "date": "2026-12-23",
+      "shock_magnitude": 1.129,
+      "factor_scores": {
+        "global": -0.8433,
+        "country_spread": -0.6791,
+        "cyclical_defensive": -0.3199
+      },
+      "top_long": "Crude Oil",
+      "top_short": "Healthcare"
     }
   ]
 }

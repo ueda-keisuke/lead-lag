@@ -1980,6 +1980,17 @@
       },
       "top_long": "New Energy",
       "top_short": "Healthcare"
+    },
+    {
+      "date": "2026-12-23",
+      "shock_magnitude": 1.1397,
+      "factor_scores": {
+        "global": -1.0859,
+        "country_spread": 0.0058,
+        "cyclical_defensive": -0.3458
+      },
+      "top_long": "New Energy",
+      "top_short": "Healthcare"
     }
   ]
 }
