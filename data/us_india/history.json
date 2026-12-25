@@ -1925,6 +1925,17 @@
       },
       "top_long": "Metals",
       "top_short": "Consumption"
+    },
+    {
+      "date": "2026-12-24",
+      "shock_magnitude": 1.9939,
+      "factor_scores": {
+        "global": -1.9427,
+        "country_spread": -0.0284,
+        "cyclical_defensive": 0.4482
+      },
+      "top_long": "Pharma",
+      "top_short": "PSU Banks"
     }
   ]
 }
