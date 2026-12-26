@@ -1930,9 +1930,9 @@
       "date": "2026-12-24",
       "shock_magnitude": 1.9939,
       "factor_scores": {
-        "global": -1.9427,
-        "country_spread": -0.0284,
-        "cyclical_defensive": 0.4482
+        "global": -1.942,
+        "country_spread": -0.0596,
+        "cyclical_defensive": 0.4483
       },
       "top_long": "Pharma",
       "top_short": "PSU Banks"

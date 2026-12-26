@@ -2128,9 +2128,9 @@
       "date": "2026-12-24",
       "shock_magnitude": 1.9946,
       "factor_scores": {
-        "global": -1.518,
-        "country_spread": -1.2254,
-        "cyclical_defensive": 0.4152
+        "global": -1.517,
+        "country_spread": -1.2266,
+        "cyclical_defensive": 0.4151
       },
       "top_long": "Gold",
       "top_short": "Technology"

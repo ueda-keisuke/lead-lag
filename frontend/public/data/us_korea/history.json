@@ -2115,11 +2115,11 @@
     },
     {
       "date": "2026-12-24",
-      "shock_magnitude": 1.9898,
+      "shock_magnitude": 1.9899,
       "factor_scores": {
-        "global": -1.7551,
-        "country_spread": -0.8367,
-        "cyclical_defensive": 0.4233
+        "global": -1.7392,
+        "country_spread": -0.8694,
+        "cyclical_defensive": 0.423
       },
       "top_long": "Insurance",
       "top_short": "Automobiles"

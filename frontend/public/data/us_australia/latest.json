@@ -1,7 +1,7 @@
 {
   "market_pair_id": "us_australia",
   "signal_date": "2026-12-24",
-  "generated_at": "2026-12-25T03:16:41.935201+00:00",
+  "generated_at": "2026-12-26T03:13:37.700985+00:00",
   "leader_summary": {
     "date": "2026-12-24",
     "sector_returns": [
@@ -130,7 +130,7 @@
       {
         "ticker": "ATEC.AX",
         "name": "Technology",
-        "signal_score": -0.0372,
+        "signal_score": -0.0373,
         "position": "short",
         "rank": 10
       }
@@ -142,9 +142,9 @@
   "propagation_summary": {
     "shock_magnitude": 1.9946,
     "factor_scores": {
-      "global": -1.518,
-      "country_spread": -1.2254,
-      "cyclical_defensive": 0.4152
+      "global": -1.517,
+      "country_spread": -1.2266,
+      "cyclical_defensive": 0.4151
     }
   }
 }

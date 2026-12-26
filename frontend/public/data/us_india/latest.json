@@ -1,7 +1,7 @@
 {
   "market_pair_id": "us_india",
   "signal_date": "2026-12-24",
-  "generated_at": "2026-12-25T03:16:35.519605+00:00",
+  "generated_at": "2026-12-26T03:13:34.051263+00:00",
   "leader_summary": {
     "date": "2026-12-24",
     "sector_returns": [
@@ -67,14 +67,14 @@
       {
         "ticker": "PHARMABEES.NS",
         "name": "Pharma",
-        "signal_score": 0.1647,
+        "signal_score": 0.1648,
         "position": "long",
         "rank": 1
       },
       {
         "ticker": "CONSUMBEES.NS",
         "name": "Consumption",
-        "signal_score": 0.1455,
+        "signal_score": 0.1456,
         "position": "long",
         "rank": 2
       },
@@ -88,42 +88,42 @@
       {
         "ticker": "INFRABEES.NS",
         "name": "Infrastructure",
-        "signal_score": -0.0289,
+        "signal_score": -0.029,
         "position": "neutral",
         "rank": 4
       },
       {
         "ticker": "METALIETF.NS",
         "name": "Metals",
-        "signal_score": -0.0315,
+        "signal_score": -0.0314,
         "position": "neutral",
         "rank": 5
       },
       {
         "ticker": "ITBEES.NS",
         "name": "IT",
-        "signal_score": -0.044,
+        "signal_score": -0.0448,
         "position": "neutral",
         "rank": 6
       },
       {
         "ticker": "AUTOIETF.NS",
         "name": "Automobiles",
-        "signal_score": -0.0464,
+        "signal_score": -0.0467,
         "position": "neutral",
         "rank": 7
       },
       {
         "ticker": "BANKBEES.NS",
         "name": "Banks",
-        "signal_score": -0.0474,
+        "signal_score": -0.0471,
         "position": "short",
         "rank": 8
       },
       {
         "ticker": "PSUBNKBEES.NS",
         "name": "PSU Banks",
-        "signal_score": -0.0509,
+        "signal_score": -0.0505,
         "position": "short",
         "rank": 9
       }
@@ -135,9 +135,9 @@
   "propagation_summary": {
     "shock_magnitude": 1.9939,
     "factor_scores": {
-      "global": -1.9427,
-      "country_spread": -0.0284,
-      "cyclical_defensive": 0.4482
+      "global": -1.942,
+      "country_spread": -0.0596,
+      "cyclical_defensive": 0.4483
     }
   }
 }

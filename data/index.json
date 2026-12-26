@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-25T03:16:41.949865+00:00",
+  "last_updated": "2026-12-26T03:13:37.715091+00:00",
   "market_pairs": [
     {
       "id": "us_japan",
       "name": "US → Japan",
-      "latest_date": "2026-12-24"
+      "latest_date": "2026-12-25"
     },
     {
       "id": "us_korea",

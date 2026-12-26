@@ -1,7 +1,7 @@
 {
   "market_pair_id": "us_hongkong",
   "signal_date": "2026-12-24",
-  "generated_at": "2026-12-25T03:16:38.865273+00:00",
+  "generated_at": "2026-12-26T03:13:35.339292+00:00",
   "leader_summary": {
     "date": "2026-12-24",
     "sector_returns": [
@@ -67,28 +67,28 @@
       {
         "ticker": "3174.HK",
         "name": "Healthcare",
-        "signal_score": 0.1985,
+        "signal_score": 0.1986,
         "position": "long",
         "rank": 1
       },
       {
         "ticker": "3191.HK",
         "name": "New Energy",
-        "signal_score": -0.0055,
+        "signal_score": -0.0056,
         "position": "long",
         "rank": 2
       },
       {
         "ticker": "3192.HK",
         "name": "Semiconductor",
-        "signal_score": -0.0088,
+        "signal_score": -0.0089,
         "position": "neutral",
         "rank": 3
       },
       {
         "ticker": "3173.HK",
         "name": "Consumer",
-        "signal_score": -0.0135,
+        "signal_score": -0.0137,
         "position": "neutral",
         "rank": 4
       },
@@ -109,21 +109,21 @@
       {
         "ticker": "3067.HK",
         "name": "Hang Seng Tech",
-        "signal_score": -0.0279,
+        "signal_score": -0.0278,
         "position": "neutral",
         "rank": 7
       },
       {
         "ticker": "3033.HK",
         "name": "CSOP Hang Seng Tech",
-        "signal_score": -0.0286,
+        "signal_score": -0.0285,
         "position": "short",
         "rank": 8
       },
       {
         "ticker": "3110.HK",
         "name": "Clean Energy",
-        "signal_score": -0.0295,
+        "signal_score": -0.0293,
         "position": "short",
         "rank": 9
       }
@@ -135,9 +135,9 @@
   "propagation_summary": {
     "shock_magnitude": 2.0015,
     "factor_scores": {
-      "global": -1.9417,
-      "country_spread": -0.1363,
-      "cyclical_defensive": 0.4658
+      "global": -1.9342,
+      "country_spread": -0.2185,
+      "cyclical_defensive": 0.4659
     }
   }
 }

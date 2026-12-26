@@ -1996,9 +1996,9 @@
       "date": "2026-12-24",
       "shock_magnitude": 2.0015,
       "factor_scores": {
-        "global": -1.9417,
-        "country_spread": -0.1363,
-        "cyclical_defensive": 0.4658
+        "global": -1.9342,
+        "country_spread": -0.2185,
+        "cyclical_defensive": 0.4659
       },
       "top_long": "Healthcare",
       "top_short": "Clean Energy"
