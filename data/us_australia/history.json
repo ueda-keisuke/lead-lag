@@ -2134,6 +2134,17 @@
       },
       "top_long": "Gold",
       "top_short": "Technology"
+    },
+    {
+      "date": "2026-12-28",
+      "shock_magnitude": 0.5841,
+      "factor_scores": {
+        "global": 0.3675,
+        "country_spread": 0.3148,
+        "cyclical_defensive": -0.3271
+      },
+      "top_long": "Crude Oil",
+      "top_short": "Healthcare"
     }
   ]
 }

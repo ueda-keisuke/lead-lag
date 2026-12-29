@@ -1,136 +1,136 @@
 {
   "market_pair_id": "us_australia",
-  "signal_date": "2026-12-24",
-  "generated_at": "2026-12-26T03:13:37.700985+00:00",
+  "signal_date": "2026-12-28",
+  "generated_at": "2026-12-29T04:47:30.497974+00:00",
   "leader_summary": {
-    "date": "2026-12-24",
+    "date": "2026-12-28",
     "sector_returns": [
       {
         "ticker": "XLB",
         "name": "Materials",
-        "return_pct": 0.85
+        "return_pct": 0.28
       },
       {
         "ticker": "XLE",
         "name": "Energy",
-        "return_pct": 0.88
+        "return_pct": 0.35
       },
       {
         "ticker": "XLF",
         "name": "Financials",
-        "return_pct": 1.04
+        "return_pct": -0.21
       },
       {
         "ticker": "XLI",
         "name": "Industrials",
-        "return_pct": 0.65
+        "return_pct": 0.0
       },
       {
         "ticker": "XLK",
         "name": "Information Technology",
-        "return_pct": 0.45
+        "return_pct": -0.13
       },
       {
         "ticker": "XLP",
         "name": "Consumer Staples",
-        "return_pct": 0.72
+        "return_pct": 0.31
       },
       {
         "ticker": "XLRE",
         "name": "Real Estate",
-        "return_pct": 1.19
+        "return_pct": 0.02
       },
       {
         "ticker": "XLU",
         "name": "Utilities",
-        "return_pct": 0.78
+        "return_pct": -0.14
       },
       {
         "ticker": "XLV",
         "name": "Health Care",
-        "return_pct": 0.96
+        "return_pct": -0.07
       },
       {
         "ticker": "XLY",
         "name": "Consumer Discretionary",
-        "return_pct": 0.52
+        "return_pct": -0.42
       },
       {
         "ticker": "XLC",
         "name": "Communication Services",
-        "return_pct": 1.21
+        "return_pct": -0.87
       }
     ]
   },
   "signal": {
     "sectors": [
       {
-        "ticker": "QAU.AX",
-        "name": "Gold",
-        "signal_score": 0.1566,
+        "ticker": "OOO.AX",
+        "name": "Crude Oil",
+        "signal_score": 0.0307,
         "position": "long",
         "rank": 1
       },
       {
-        "ticker": "HLTH.AX",
-        "name": "Healthcare",
-        "signal_score": 0.1522,
+        "ticker": "FUEL.AX",
+        "name": "Energy",
+        "signal_score": 0.0285,
         "position": "long",
         "rank": 2
       },
       {
-        "ticker": "FUEL.AX",
-        "name": "Energy",
-        "signal_score": -0.023,
+        "ticker": "QFN.AX",
+        "name": "Financials (Beta)",
+        "signal_score": 0.0262,
         "position": "long",
         "rank": 3
       },
       {
-        "ticker": "OOO.AX",
-        "name": "Crude Oil",
-        "signal_score": -0.0256,
+        "ticker": "OZF.AX",
+        "name": "Financials",
+        "signal_score": 0.0258,
         "position": "neutral",
         "rank": 4
       },
       {
-        "ticker": "OZR.AX",
-        "name": "Resources",
-        "signal_score": -0.028,
+        "ticker": "MVA.AX",
+        "name": "Australian Equities",
+        "signal_score": 0.0256,
         "position": "neutral",
         "rank": 5
       },
       {
-        "ticker": "QFN.AX",
-        "name": "Financials (Beta)",
-        "signal_score": -0.0317,
+        "ticker": "SLF.AX",
+        "name": "Listed Property",
+        "signal_score": 0.0244,
         "position": "neutral",
         "rank": 6
       },
       {
-        "ticker": "OZF.AX",
-        "name": "Financials",
-        "signal_score": -0.0318,
+        "ticker": "OZR.AX",
+        "name": "Resources",
+        "signal_score": 0.0234,
         "position": "neutral",
         "rank": 7
       },
       {
-        "ticker": "SLF.AX",
-        "name": "Listed Property",
-        "signal_score": -0.0359,
+        "ticker": "ATEC.AX",
+        "name": "Technology",
+        "signal_score": 0.0228,
         "position": "short",
         "rank": 8
       },
       {
-        "ticker": "MVA.AX",
-        "name": "Australian Equities",
-        "signal_score": -0.0369,
+        "ticker": "QAU.AX",
+        "name": "Gold",
+        "signal_score": -0.1177,
         "position": "short",
         "rank": 9
       },
       {
-        "ticker": "ATEC.AX",
-        "name": "Technology",
-        "signal_score": -0.0373,
+        "ticker": "HLTH.AX",
+        "name": "Healthcare",
+        "signal_score": -0.1195,
         "position": "short",
         "rank": 10
       }
@@ -140,11 +140,11 @@
     "neutral_count": 4
   },
   "propagation_summary": {
-    "shock_magnitude": 1.9946,
+    "shock_magnitude": 0.5841,
     "factor_scores": {
-      "global": -1.517,
-      "country_spread": -1.2266,
-      "cyclical_defensive": 0.4151
+      "global": 0.3675,
+      "country_spread": 0.3148,
+      "cyclical_defensive": -0.3271
     }
   }
 }
