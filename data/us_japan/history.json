@@ -2156,6 +2156,17 @@
       },
       "top_long": "Machinery",
       "top_short": "Retail"
+    },
+    {
+      "date": "2026-12-29",
+      "shock_magnitude": 0.6446,
+      "factor_scores": {
+        "global": 0.1319,
+        "country_spread": 0.4976,
+        "cyclical_defensive": -0.3879
+      },
+      "top_long": "Machinery",
+      "top_short": "Retail"
     }
   ]
 }

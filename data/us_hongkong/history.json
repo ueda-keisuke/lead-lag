@@ -2013,6 +2013,17 @@
       },
       "top_long": "Internet / Tech",
       "top_short": "Healthcare"
+    },
+    {
+      "date": "2026-12-29",
+      "shock_magnitude": 0.8129,
+      "factor_scores": {
+        "global": 0.5332,
+        "country_spread": 0.0782,
+        "cyclical_defensive": -0.6086
+      },
+      "top_long": "Internet / Tech",
+      "top_short": "Healthcare"
     }
   ]
 }
