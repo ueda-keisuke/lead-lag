@@ -2024,6 +2024,17 @@
       },
       "top_long": "Internet / Tech",
       "top_short": "Healthcare"
+    },
+    {
+      "date": "2026-12-30",
+      "shock_magnitude": 3.0289,
+      "factor_scores": {
+        "global": 2.911,
+        "country_spread": 0.1938,
+        "cyclical_defensive": -0.8143
+      },
+      "top_long": "Clean Energy",
+      "top_short": "Healthcare"
     }
   ]
 }
