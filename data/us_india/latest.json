@@ -1,19 +1,19 @@
 {
   "market_pair_id": "us_india",
-  "signal_date": "2026-12-30",
-  "generated_at": "2026-12-31T03:47:04.705445+00:00",
+  "signal_date": "2026-12-31",
+  "generated_at": "2027-01-01T03:54:11.074181+00:00",
   "leader_summary": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "sector_returns": [
       {
         "ticker": "XLB",
         "name": "Materials",
-        "return_pct": -1.7
+        "return_pct": -0.43
       },
       {
         "ticker": "XLE",
         "name": "Energy",
-        "return_pct": -0.7
+        "return_pct": 0.11
       },
       {
         "ticker": "XLF",
@@ -23,42 +23,42 @@
       {
         "ticker": "XLI",
         "name": "Industrials",
-        "return_pct": -0.73
+        "return_pct": -1.49
       },
       {
         "ticker": "XLK",
         "name": "Information Technology",
-        "return_pct": -0.63
+        "return_pct": -1.37
       },
       {
         "ticker": "XLP",
         "name": "Consumer Staples",
-        "return_pct": -1.28
+        "return_pct": -0.25
       },
       {
         "ticker": "XLRE",
         "name": "Real Estate",
-        "return_pct": -1.29
+        "return_pct": -1.33
       },
       {
         "ticker": "XLU",
         "name": "Utilities",
-        "return_pct": -1.35
+        "return_pct": -0.88
       },
       {
         "ticker": "XLV",
         "name": "Health Care",
-        "return_pct": -0.56
+        "return_pct": -0.58
       },
       {
         "ticker": "XLY",
         "name": "Consumer Discretionary",
-        "return_pct": -0.62
+        "return_pct": -0.72
       },
       {
         "ticker": "XLC",
         "name": "Communication Services",
-        "return_pct": -1.31
+        "return_pct": -0.51
       }
     ]
   },
@@ -67,63 +67,63 @@
       {
         "ticker": "PSUBNKBEES.NS",
         "name": "PSU Banks",
-        "signal_score": 0.0812,
+        "signal_score": 0.0458,
         "position": "long",
         "rank": 1
       },
       {
         "ticker": "BANKBEES.NS",
         "name": "Banks",
-        "signal_score": 0.0767,
+        "signal_score": 0.0456,
         "position": "long",
         "rank": 2
       },
       {
         "ticker": "AUTOIETF.NS",
         "name": "Automobiles",
-        "signal_score": 0.075,
+        "signal_score": 0.0442,
         "position": "neutral",
         "rank": 3
       },
       {
         "ticker": "ITBEES.NS",
         "name": "IT",
-        "signal_score": 0.0743,
+        "signal_score": 0.0432,
         "position": "neutral",
         "rank": 4
       },
       {
         "ticker": "INFRABEES.NS",
         "name": "Infrastructure",
-        "signal_score": 0.0547,
+        "signal_score": 0.0279,
         "position": "neutral",
         "rank": 5
       },
       {
         "ticker": "METALIETF.NS",
         "name": "Metals",
-        "signal_score": 0.0539,
+        "signal_score": 0.0253,
         "position": "neutral",
         "rank": 6
       },
       {
         "ticker": "JUNIORBEES.NS",
         "name": "Nifty Next 50",
-        "signal_score": 0.0507,
+        "signal_score": 0.0253,
         "position": "neutral",
         "rank": 7
       },
       {
         "ticker": "CONSUMBEES.NS",
         "name": "Consumption",
-        "signal_score": -0.2565,
+        "signal_score": -0.1467,
         "position": "short",
         "rank": 8
       },
       {
         "ticker": "PHARMABEES.NS",
         "name": "Pharma",
-        "signal_score": -0.2847,
+        "signal_score": -0.1699,
         "position": "short",
         "rank": 9
       }
@@ -133,11 +133,11 @@
     "neutral_count": 5
   },
   "propagation_summary": {
-    "shock_magnitude": 3.0169,
+    "shock_magnitude": 2.1523,
     "factor_scores": {
-      "global": 2.9075,
-      "country_spread": 0.1543,
-      "cyclical_defensive": -0.7902
+      "global": 2.0997,
+      "country_spread": 0.1329,
+      "cyclical_defensive": -0.454
     }
   }
 }

@@ -2167,6 +2167,17 @@
       },
       "top_long": "Australian Equities",
       "top_short": "Gold"
+    },
+    {
+      "date": "2026-12-31",
+      "shock_magnitude": 2.1533,
+      "factor_scores": {
+        "global": 1.6359,
+        "country_spread": 1.3381,
+        "cyclical_defensive": -0.4121
+      },
+      "top_long": "Technology",
+      "top_short": "Gold"
     }
   ]
 }
