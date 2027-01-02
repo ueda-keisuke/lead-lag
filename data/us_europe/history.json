@@ -2073,9 +2073,9 @@
       "date": "2026-12-31",
       "shock_magnitude": 2.139,
       "factor_scores": {
-        "global": 1.6642,
-        "country_spread": 1.336,
-        "cyclical_defensive": -0.1446
+        "global": 1.6644,
+        "country_spread": 1.3329,
+        "cyclical_defensive": -0.1683
       },
       "top_long": "Energy",
       "top_short": "Health Care"

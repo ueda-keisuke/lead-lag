@@ -1,64 +1,64 @@
 {
   "market_pair_id": "us_india",
-  "signal_date": "2026-12-31",
-  "generated_at": "2027-01-01T03:54:11.074181+00:00",
+  "signal_date": "2027-01-01",
+  "generated_at": "2027-01-02T03:35:35.671909+00:00",
   "leader_summary": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "sector_returns": [
       {
         "ticker": "XLB",
         "name": "Materials",
-        "return_pct": -0.43
+        "return_pct": 0.0
       },
       {
         "ticker": "XLE",
         "name": "Energy",
-        "return_pct": 0.11
+        "return_pct": 0.0
       },
       {
         "ticker": "XLF",
         "name": "Financials",
-        "return_pct": -0.96
+        "return_pct": 0.0
       },
       {
         "ticker": "XLI",
         "name": "Industrials",
-        "return_pct": -1.49
+        "return_pct": 0.0
       },
       {
         "ticker": "XLK",
         "name": "Information Technology",
-        "return_pct": -1.37
+        "return_pct": 0.0
       },
       {
         "ticker": "XLP",
         "name": "Consumer Staples",
-        "return_pct": -0.25
+        "return_pct": 0.0
       },
       {
         "ticker": "XLRE",
         "name": "Real Estate",
-        "return_pct": -1.33
+        "return_pct": 0.0
       },
       {
         "ticker": "XLU",
         "name": "Utilities",
-        "return_pct": -0.88
+        "return_pct": 0.0
       },
       {
         "ticker": "XLV",
         "name": "Health Care",
-        "return_pct": -0.58
+        "return_pct": 0.0
       },
       {
         "ticker": "XLY",
         "name": "Consumer Discretionary",
-        "return_pct": -0.72
+        "return_pct": 0.0
       },
       {
         "ticker": "XLC",
         "name": "Communication Services",
-        "return_pct": -0.51
+        "return_pct": 0.0
       }
     ]
   },
@@ -67,63 +67,63 @@
       {
         "ticker": "PSUBNKBEES.NS",
         "name": "PSU Banks",
-        "signal_score": 0.0458,
+        "signal_score": 0.0135,
         "position": "long",
         "rank": 1
       },
       {
-        "ticker": "BANKBEES.NS",
-        "name": "Banks",
-        "signal_score": 0.0456,
+        "ticker": "ITBEES.NS",
+        "name": "IT",
+        "signal_score": 0.0129,
         "position": "long",
         "rank": 2
       },
       {
-        "ticker": "AUTOIETF.NS",
-        "name": "Automobiles",
-        "signal_score": 0.0442,
+        "ticker": "METALIETF.NS",
+        "name": "Metals",
+        "signal_score": 0.0113,
         "position": "neutral",
         "rank": 3
       },
       {
-        "ticker": "ITBEES.NS",
-        "name": "IT",
-        "signal_score": 0.0432,
+        "ticker": "AUTOIETF.NS",
+        "name": "Automobiles",
+        "signal_score": 0.0113,
         "position": "neutral",
         "rank": 4
       },
       {
         "ticker": "INFRABEES.NS",
         "name": "Infrastructure",
-        "signal_score": 0.0279,
+        "signal_score": 0.011,
         "position": "neutral",
         "rank": 5
       },
       {
-        "ticker": "METALIETF.NS",
-        "name": "Metals",
-        "signal_score": 0.0253,
+        "ticker": "BANKBEES.NS",
+        "name": "Banks",
+        "signal_score": 0.0107,
         "position": "neutral",
         "rank": 6
       },
       {
         "ticker": "JUNIORBEES.NS",
         "name": "Nifty Next 50",
-        "signal_score": 0.0253,
+        "signal_score": 0.0105,
         "position": "neutral",
         "rank": 7
       },
       {
         "ticker": "CONSUMBEES.NS",
         "name": "Consumption",
-        "signal_score": -0.1467,
+        "signal_score": -0.0475,
         "position": "short",
         "rank": 8
       },
       {
         "ticker": "PHARMABEES.NS",
         "name": "Pharma",
-        "signal_score": -0.1699,
+        "signal_score": -0.0481,
         "position": "short",
         "rank": 9
       }
@@ -133,11 +133,11 @@
     "neutral_count": 5
   },
   "propagation_summary": {
-    "shock_magnitude": 2.1523,
+    "shock_magnitude": 0.2068,
     "factor_scores": {
-      "global": 2.0997,
-      "country_spread": 0.1329,
-      "cyclical_defensive": -0.454
+      "global": 0.1487,
+      "country_spread": 0.018,
+      "cyclical_defensive": -0.1426
     }
   }
 }

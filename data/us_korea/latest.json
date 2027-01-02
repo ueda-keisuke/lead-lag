@@ -1,7 +1,7 @@
 {
   "market_pair_id": "us_korea",
   "signal_date": "2026-12-31",
-  "generated_at": "2027-01-01T03:54:06.778626+00:00",
+  "generated_at": "2027-01-02T03:35:29.247259+00:00",
   "leader_summary": {
     "date": "2026-12-31",
     "sector_returns": [
@@ -109,7 +109,7 @@
       {
         "ticker": "091170.KS",
         "name": "Banks",
-        "signal_score": 0.041,
+        "signal_score": 0.0411,
         "position": "neutral",
         "rank": 7
       },
@@ -142,9 +142,9 @@
   "propagation_summary": {
     "shock_magnitude": 2.1476,
     "factor_scores": {
-      "global": 1.9457,
-      "country_spread": 0.8047,
-      "cyclical_defensive": -0.4229
+      "global": 1.9539,
+      "country_spread": 0.7845,
+      "cyclical_defensive": -0.423
     }
   }
 }

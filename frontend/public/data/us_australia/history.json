@@ -2170,11 +2170,11 @@
     },
     {
       "date": "2026-12-31",
-      "shock_magnitude": 2.1533,
+      "shock_magnitude": 2.1532,
       "factor_scores": {
-        "global": 1.6359,
-        "country_spread": 1.3381,
-        "cyclical_defensive": -0.4121
+        "global": 1.6374,
+        "country_spread": 1.3361,
+        "cyclical_defensive": -0.4124
       },
       "top_long": "Technology",
       "top_short": "Gold"

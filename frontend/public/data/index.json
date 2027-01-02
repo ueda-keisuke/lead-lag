@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T03:54:16.581288+00:00",
+  "last_updated": "2027-01-02T03:35:43.288434+00:00",
   "market_pairs": [
     {
       "id": "us_japan",
@@ -19,7 +19,7 @@
     {
       "id": "us_india",
       "name": "US → India",
-      "latest_date": "2026-12-31"
+      "latest_date": "2027-01-01"
     },
     {
       "id": "us_hongkong",
